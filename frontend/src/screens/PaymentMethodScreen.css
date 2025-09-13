@@ -1,0 +1,168 @@
+/* PaymentMethodScreen.css - Blue Theme Version */
+
+.payment-container {
+  padding: 2rem;
+  background: #f0f7ff; /* light blue background */
+  min-height: 100vh;
+}
+
+.payment-content {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.payment-title {
+  color: #1a4d8f; /* deep blue */
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.payment-form {
+  margin-top: 1.5rem;
+}
+
+.payment-option {
+  margin-bottom: 1.5rem;
+  padding: 1.2rem;
+  border: 2px solid #a3c4f3; /* soft blue border */
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  background: #e8f1ff; /* very light blue */
+}
+
+.payment-option:hover {
+  border-color: #4a90e2; /* vibrant blue on hover */
+  background: #d0e4ff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(74, 144, 226, 0.1);
+}
+
+.payment-option:has(.form-check-input:checked) {
+  border-color: #4a90e2;
+  background: #d0e4ff;
+}
+
+.form-check-input {
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.8rem;
+  border: 2px solid #a3c4f3;
+}
+
+.form-check-input:checked {
+  background-color: #4a90e2;
+  border-color: #4a90e2;
+}
+
+.form-check-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 0.25rem rgba(74, 144, 226, 0.25);
+}
+
+.form-check-label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1a4d8f;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.payment-icon {
+  margin-right: 0.8rem;
+  font-size: 1.4rem;
+  color: #4a90e2;
+}
+
+.continue-btn {
+  width: 100%;
+  background: linear-gradient(to right, #4a90e2, #1a4d8f);
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+  margin-top: 1rem;
+}
+
+.continue-btn:hover {
+  background: linear-gradient(to right, #1a4d8f, #4a90e2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(74, 144, 226, 0.4);
+}
+
+.continue-btn:active {
+  transform: translateY(0);
+}
+
+/* Checkout steps customization */
+.checkout-steps {
+  margin-bottom: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .payment-container {
+    padding: 1rem;
+  }
+  
+  .payment-content {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  .payment-title {
+    font-size: 1.7rem;
+  }
+  
+  .payment-option {
+    padding: 1rem;
+  }
+  
+  .form-check-label {
+    font-size: 1rem;
+  }
+  
+  .payment-icon {
+    font-size: 1.2rem;
+  }
+  
+  .continue-btn {
+    padding: 0.9rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .payment-content {
+    padding: 1.2rem;
+  }
+  
+  .payment-title {
+    font-size: 1.5rem;
+  }
+  
+  .payment-option {
+    padding: 0.8rem;
+  }
+  
+  .form-check-label {
+    font-size: 0.95rem;
+  }
+}
+
+/* Font Awesome icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');

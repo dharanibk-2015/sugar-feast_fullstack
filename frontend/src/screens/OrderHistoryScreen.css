@@ -1,0 +1,178 @@
+/* OrderHistoryScreen.css */
+.order-history-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.order-history-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #4b0082; /* Indigo */
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table Styling */
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.orders-table thead {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+.orders-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.orders-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+}
+
+.orders-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.orders-table tbody tr:hover {
+  background-color: #f9f9ff;
+  transition: background-color 0.3s ease;
+}
+
+/* Order Info */
+.order-id {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.order-date {
+  white-space: nowrap;
+}
+
+.order-total {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Status Labels */
+.order-status-paid,
+.order-status-delivered {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.order-status-not-paid,
+.order-status-not-delivered {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* Buttons */
+.details-button {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.details-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #7f8c8d;
+}
+
+.empty-state-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #a29bfe;
+}
+
+.empty-state-message {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.shop-now-button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.shop-now-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .order-history-container {
+    padding: 1rem;
+  }
+  
+  .orders-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .orders-table th,
+  .orders-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.85rem;
+  }
+  
+  .order-id {
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 576px) {
+  .order-history-title {
+    font-size: 1.5rem;
+  }
+  
+  .orders-table {
+    font-size: 0.8rem;
+  }
+  
+  .details-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

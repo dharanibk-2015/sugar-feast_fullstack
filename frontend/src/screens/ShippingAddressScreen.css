@@ -1,0 +1,229 @@
+.pastry-shipping-screen {
+  background-color: #f0f8ff; /* Light blue background */
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.pastry-container {
+  max-width: 700px;
+}
+
+.pastry-shipping-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(145deg, #e6f2ff, #cce5ff);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(26, 77, 143, 0.1);
+}
+
+.pastry-shipping-header h1 {
+  color: #1a4d8f; /* Dark blue */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.shipping-subtitle {
+  color: #3498db; /* Medium blue */
+  font-style: italic;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.pastry-shipping-card {
+  border-radius: 15px;
+  border: 1px solid #cce5ff;
+  box-shadow: 0 6px 15px rgba(26, 77, 143, 0.1);
+  overflow: hidden;
+}
+
+.pastry-shipping-form {
+  padding: 10px;
+}
+
+.pastry-shipping-form .form-label {
+  color: #1a4d8f;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.pastry-shipping-form .form-label i {
+  margin-right: 10px;
+  color: #3498db;
+  width: 20px;
+}
+
+.pastry-form-input {
+  border: 2px solid #99ccff;
+  border-radius: 10px;
+  padding: 12px 15px;
+  background-color: #e6f2ff;
+  transition: all 0.3s ease;
+}
+
+.pastry-form-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+  background-color: #fff;
+}
+
+.pastry-form-input::placeholder {
+  color: #1a4d8f;
+  opacity: 0.7;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-row .form-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.map-section .form-label {
+  margin-bottom: 15px;
+}
+
+.map-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.map-btn {
+  background: linear-gradient(to right, #3498db, #1a4d8f);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(26, 77, 143, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+}
+
+.map-btn:hover {
+  background: linear-gradient(to right, #1a4d8f, #3498db);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(26, 77, 143, 0.4);
+  color: white;
+}
+
+.location-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background-color: #e6fff2; /* Soft greenish-blue */
+  border-radius: 10px;
+  border: 1px solid #b3ffd9;
+  color: #1a4d8f;
+  font-size: 0.9rem;
+}
+
+.location-info i {
+  color: #1a4d8f;
+}
+
+.location-info.no-location {
+  background-color: #e6f2ff;
+  border: 1px dashed #99ccff;
+  color: #3498db;
+}
+
+.location-info.no-location i {
+  color: #3498db;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.continue-btn {
+  background: linear-gradient(to right, #3498db, #1a4d8f);
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(26, 77, 143, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.continue-btn:hover {
+  background: linear-gradient(to right, #1a4d8f, #3498db);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(26, 77, 143, 0.4);
+}
+
+/* CheckoutSteps customization for pastry theme */
+.checkout-steps {
+  padding: 20px;
+  background-color: #e6f2ff;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  border: 1px solid #cce5ff;
+}
+
+.checkout-steps > div {
+  color: #1a4d8f;
+}
+
+.checkout-steps .active {
+  color: #3498db;
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pastry-container {
+    padding: 0 15px;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .form-row .form-group {
+    min-width: 100%;
+  }
+  
+  .map-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .pastry-shipping-header {
+    padding: 15px;
+  }
+  
+  .pastry-shipping-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .shipping-subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Custom placeholder styling */
+.pastry-form-input::-webkit-input-placeholder { color: #1a4d8f; opacity: 0.7; }
+.pastry-form-input::-moz-placeholder { color: #1a4d8f; opacity: 0.7; }
+.pastry-form-input:-ms-input-placeholder { color: #1a4d8f; opacity: 0.7; }
+.pastry-form-input:-moz-placeholder { color: #1a4d8f; opacity: 0.7; }

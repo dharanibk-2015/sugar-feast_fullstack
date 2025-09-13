@@ -1,0 +1,248 @@
+/* Pastry Admin Screen - Blue Theme */
+
+.pastry-admin-screen {
+  background-color: #f0f7ff; /* light blue background */
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.pastry-container {
+  max-width: 900px;
+}
+
+.pastry-admin-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(145deg, #e6f0ff, #cce0ff); /* light blue gradient */
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(26, 77, 143, 0.1);
+}
+
+.pastry-admin-header h1 {
+  color: #1a4d8f; /* deep blue */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.admin-subtitle {
+  color: #4a90e2; /* vibrant blue */
+  font-style: italic;
+  margin: 0;
+}
+
+.pastry-form-card {
+  border-radius: 15px;
+  border: 1px solid #a3c4f3; /* soft blue border */
+  box-shadow: 0 6px 15px rgba(26, 77, 143, 0.1);
+  overflow: hidden;
+}
+
+.pastry-form {
+  padding: 10px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-row .form-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.pastry-form .form-label {
+  color: #1a4d8f;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.pastry-form .form-label i {
+  margin-right: 10px;
+  color: #4a90e2;
+  width: 20px;
+}
+
+.pastry-input, .pastry-textarea, .pastry-upload {
+  border: 2px solid #a3c4f3;
+  border-radius: 10px;
+  padding: 12px 15px;
+  background-color: #e6f0ff;
+  transition: all 0.3s ease;
+}
+
+.pastry-input:focus, .pastry-textarea:focus, .pastry-upload:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+  background-color: #fff;
+}
+
+.pastry-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.upload-label {
+  display: block;
+  padding: 10px 15px;
+  background-color: #cce0ff;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  color: #1a4d8f;
+  font-weight: 600;
+}
+
+.images-list {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.image-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e6f0ff;
+  border: 1px solid #a3c4f3;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+.image-url {
+  flex: 1;
+  font-size: 0.9rem;
+  color: #1a4d8f;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 10px;
+}
+
+.delete-image-btn {
+  color: #4a90e2;
+  border: none;
+  background: transparent;
+  padding: 5px;
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.delete-image-btn:hover {
+  color: #1a4d8f;
+  transform: scale(1.1);
+}
+
+.no-images-msg {
+  text-align: center;
+  padding: 15px;
+  color: #4a90e2;
+  font-style: italic;
+  background-color: #e6f0ff;
+  border-radius: 10px;
+  border: 1px dashed #a3c4f3;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.update-btn {
+  background: linear-gradient(to right, #4a90e2, #1a4d8f);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(26, 77, 143, 0.3);
+  min-width: 200px;
+}
+
+.update-btn:hover:not(:disabled) {
+  background: linear-gradient(to right, #1a4d8f, #4a90e2);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(26, 77, 143, 0.4);
+}
+
+.update-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.cancel-btn {
+  border: 2px solid #1a4d8f;
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #1a4d8f;
+  background: transparent;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.cancel-btn:hover {
+  background-color: #1a4d8f;
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .update-btn, .cancel-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .image-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .delete-image-btn {
+    align-self: flex-end;
+  }
+}
+
+/* Loading box customization */
+.loading-box {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* MessageBox customization */
+.alert {
+  border-radius: 10px;
+  border: none;
+}
+
+.alert-danger {
+  background-color: #e0f0ff;
+  color: #1a4d8f;
+  border-left: 4px solid #1a4d8f;
+}
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');

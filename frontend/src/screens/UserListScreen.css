@@ -1,0 +1,269 @@
+.pastry-user-list-screen {
+  background-color: #f0f8ff; /* Light blue background */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.pastry-admin-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: linear-gradient(145deg, #e6f2ff, #cce5ff);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(26, 77, 143, 0.1);
+}
+
+.pastry-admin-header h1 {
+  color: #1a4d8f; /* Dark blue */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.admin-subtitle {
+  color: #3498db; /* Medium blue */
+  font-style: italic;
+  margin: 0;
+}
+
+.pastry-users-card {
+  border-radius: 15px;
+  border: 1px solid #cce5ff;
+  box-shadow: 0 6px 15px rgba(26, 77, 143, 0.1);
+  overflow: hidden;
+}
+
+.pastry-users-table {
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.pastry-users-table thead th {
+  background: linear-gradient(145deg, #3498db, #1a4d8f);
+  color: white;
+  font-weight: 600;
+  padding: 15px;
+  text-align: left;
+  border: none;
+}
+
+.pastry-users-table thead th i {
+  margin-right: 8px;
+}
+
+.pastry-users-table tbody td {
+  padding: 15px;
+  border: 1px solid #cce5ff;
+  vertical-align: middle;
+}
+
+.user-row {
+  transition: all 0.3s ease;
+  background-color: #e6f2ff;
+}
+
+.user-row:hover {
+  background-color: #cce5ff;
+  transform: translateY(-2px);
+}
+
+.user-id {
+  color: #1a4d8f;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.user-name {
+  color: #1a4d8f;
+  font-weight: 600;
+}
+
+.user-email {
+  color: #3498db;
+}
+
+.user-role {
+  text-align: center;
+}
+
+.admin-badge, .user-badge {
+  border-radius: 15px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.admin-badge {
+  background: linear-gradient(145deg, #3498db, #1a4d8f) !important;
+}
+
+.user-badge {
+  background: linear-gradient(145deg, #85c1e9, #3498db) !important;
+}
+
+.admin-badge i, .user-badge i {
+  margin-right: 5px;
+}
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.edit-btn, .delete-btn {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.edit-btn {
+  background: linear-gradient(to right, #4dabf7, #1a4d8f);
+  color: white;
+}
+
+.edit-btn:hover {
+  background: linear-gradient(to right, #1a4d8f, #4dabf7);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(26, 77, 143, 0.3);
+  color: white;
+}
+
+.delete-btn {
+  background: linear-gradient(to right, #e74c3c, #c0392b);
+  color: white;
+}
+
+.delete-btn:hover {
+  background: linear-gradient(to right, #c0392b, #e74c3c);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(192, 57, 43, 0.3);
+  color: white;
+}
+
+.no-users-message {
+  text-align: center;
+  padding: 40px;
+  color: #1a4d8f;
+}
+
+.no-users-message i {
+  font-size: 3rem;
+  color: #3498db;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.no-users-message h3 {
+  color: #1a4d8f;
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.no-users-message p {
+  font-style: italic;
+}
+
+/* Loading box customization */
+.loading-box {
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+/* MessageBox customization */
+.alert {
+  border-radius: 10px;
+  border: none;
+}
+
+.alert-danger {
+  background-color: #ffe0e0;
+  color: #c33;
+  border-left: 4px solid #c33;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .pastry-user-list-screen {
+    padding: 10px;
+  }
+  
+  .user-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .edit-btn, .delete-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .pastry-users-table {
+    font-size: 0.9rem;
+  }
+  
+  .pastry-users-table thead th {
+    padding: 10px;
+  }
+  
+  .pastry-users-table tbody td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-responsive {
+    overflow-x: auto;
+  }
+  
+  .pastry-users-table {
+    min-width: 600px;
+  }
+  
+  .pastry-admin-header {
+    padding: 15px;
+  }
+  
+  .pastry-admin-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .admin-subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Animation for new rows */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.user-row {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.user-row:nth-child(even) {
+  background-color: #e6f2ff;
+}
+
+.user-row:hover {
+  background-color: #cce5ff;
+}
